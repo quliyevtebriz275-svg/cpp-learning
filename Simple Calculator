@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+  double number1,number2;
+  char operation;
+cout<< "enter number1" ;
+cin>> number1;
+cout<< "enter operation(+,-,/,*):";
+cin>> operation;
+cout<< "enter number2";
+cin>> number2;
+
+return 0;
+}
+
+
